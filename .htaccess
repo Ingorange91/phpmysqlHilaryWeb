@@ -1,0 +1,6 @@
+RewriteEngine On
+Options All -Indexes
+ErrorDocument 404 /cgi-bin/bad_urls.pl
+ErrorDocument 404 /public/pages/error_pages/404.php
+
+
